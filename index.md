@@ -1,7 +1,8 @@
 ---
 title: Home
 layout: home
+nav_order: 0
 ---
 
-Welcome to the fish pond
+welcome to phishi
 :)
